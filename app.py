@@ -43,16 +43,83 @@ KR_SKIP_PREFIXES = (
 )
 
 KR_FALLBACK: List[Tuple[str, str, str]] = [
+    # KOSPI 반도체 / IT / 전기전자 / 전력기기
     ("005930.KS", "삼성전자", "KOSPI"), ("000660.KS", "SK하이닉스", "KOSPI"),
-    ("373220.KS", "LG에너지솔루션", "KOSPI"), ("207940.KS", "삼성바이오로직스", "KOSPI"),
+    ("373220.KS", "LG에너지솔루션", "KOSPI"), ("006400.KS", "삼성SDI", "KOSPI"),
+    ("066570.KS", "LG전자", "KOSPI"), ("009150.KS", "삼성전기", "KOSPI"),
+    ("018260.KS", "삼성에스디에스", "KOSPI"), ("011070.KS", "LG이노텍", "KOSPI"),
+    ("034220.KS", "LG디스플레이", "KOSPI"), ("042700.KS", "한미반도체", "KOSPI"),
+    ("000990.KS", "DB하이텍", "KOSPI"), ("267260.KS", "HD현대일렉트릭", "KOSPI"),
+    ("298040.KS", "효성중공업", "KOSPI"), ("010120.KS", "LS ELECTRIC", "KOSPI"),
+    # KOSPI 자동차 / 부품
     ("005380.KS", "현대차", "KOSPI"), ("000270.KS", "기아", "KOSPI"),
-    ("068270.KS", "셀트리온", "KOSPI"), ("105560.KS", "KB금융", "KOSPI"),
-    ("055550.KS", "신한지주", "KOSPI"), ("035420.KS", "NAVER", "KOSPI"),
-    ("035720.KS", "카카오", "KOSPI"), ("005490.KS", "POSCO홀딩스", "KOSPI"),
-    ("051910.KS", "LG화학", "KOSPI"), ("006400.KS", "삼성SDI", "KOSPI"),
-    ("012330.KS", "현대모비스", "KOSPI"), ("086790.KS", "하나금융지주", "KOSPI"),
-    ("028260.KS", "삼성물산", "KOSPI"), ("066570.KS", "LG전자", "KOSPI"),
-    ("247540.KQ", "에코프로비엠", "KOSDAQ"), ("196170.KQ", "알테오젠", "KOSDAQ"),
+    ("012330.KS", "현대모비스", "KOSPI"), ("086280.KS", "현대글로비스", "KOSPI"),
+    ("011210.KS", "현대위아", "KOSPI"), ("161390.KS", "한국타이어앤테크놀로지", "KOSPI"),
+    ("204320.KS", "HL만도", "KOSPI"), ("018880.KS", "한온시스템", "KOSPI"),
+    # KOSPI 바이오 / 헬스케어
+    ("207940.KS", "삼성바이오로직스", "KOSPI"), ("068270.KS", "셀트리온", "KOSPI"),
+    ("000100.KS", "유한양행", "KOSPI"), ("128940.KS", "한미약품", "KOSPI"),
+    ("326030.KS", "SK바이오팜", "KOSPI"), ("302440.KS", "SK바이오사이언스", "KOSPI"),
+    ("006280.KS", "녹십자", "KOSPI"), ("069620.KS", "대웅제약", "KOSPI"),
+    # KOSPI 금융 / 보험 / 증권 / 지주
+    ("105560.KS", "KB금융", "KOSPI"), ("055550.KS", "신한지주", "KOSPI"),
+    ("086790.KS", "하나금융지주", "KOSPI"), ("316140.KS", "우리금융지주", "KOSPI"),
+    ("138040.KS", "메리츠금융지주", "KOSPI"), ("024110.KS", "기업은행", "KOSPI"),
+    ("032830.KS", "삼성생명", "KOSPI"), ("000810.KS", "삼성화재", "KOSPI"),
+    ("005830.KS", "DB손해보험", "KOSPI"), ("001450.KS", "현대해상", "KOSPI"),
+    ("006800.KS", "미래에셋증권", "KOSPI"), ("071050.KS", "한국금융지주", "KOSPI"),
+    ("016360.KS", "삼성증권", "KOSPI"), ("005940.KS", "NH투자증권", "KOSPI"),
+    ("323410.KS", "카카오뱅크", "KOSPI"), ("377300.KS", "카카오페이", "KOSPI"),
+    ("028260.KS", "삼성물산", "KOSPI"), ("003550.KS", "LG", "KOSPI"),
+    ("034730.KS", "SK", "KOSPI"), ("078930.KS", "GS", "KOSPI"),
+    ("001040.KS", "CJ", "KOSPI"), ("000880.KS", "한화", "KOSPI"),
+    # KOSPI 인터넷 / 게임 / 엔터 / 통신
+    ("035420.KS", "NAVER", "KOSPI"), ("035720.KS", "카카오", "KOSPI"),
+    ("259960.KS", "크래프톤", "KOSPI"), ("036570.KS", "엔씨소프트", "KOSPI"),
+    ("251270.KS", "넷마블", "KOSPI"), ("352820.KS", "하이브", "KOSPI"),
+    ("017670.KS", "SK텔레콤", "KOSPI"), ("030200.KS", "KT", "KOSPI"),
+    ("032640.KS", "LG유플러스", "KOSPI"),
+    # KOSPI 조선 / 방산 / 중공업 / 건설 / 운송
+    ("329180.KS", "HD현대중공업", "KOSPI"), ("009540.KS", "HD한국조선해양", "KOSPI"),
+    ("042660.KS", "한화오션", "KOSPI"), ("010140.KS", "삼성중공업", "KOSPI"),
+    ("012450.KS", "한화에어로스페이스", "KOSPI"), ("064350.KS", "현대로템", "KOSPI"),
+    ("079550.KS", "LIG넥스원", "KOSPI"), ("047810.KS", "한국항공우주", "KOSPI"),
+    ("034020.KS", "두산에너빌리티", "KOSPI"), ("241560.KS", "두산밥캣", "KOSPI"),
+    ("000720.KS", "현대건설", "KOSPI"), ("028050.KS", "삼성E&A", "KOSPI"),
+    ("006360.KS", "GS건설", "KOSPI"), ("047040.KS", "대우건설", "KOSPI"),
+    ("011200.KS", "HMM", "KOSPI"), ("003490.KS", "대한항공", "KOSPI"),
+    ("028670.KS", "팬오션", "KOSPI"),
+    # KOSPI 철강 / 화학 / 에너지 / 소재
+    ("005490.KS", "POSCO홀딩스", "KOSPI"), ("003670.KS", "포스코퓨처엠", "KOSPI"),
+    ("010130.KS", "고려아연", "KOSPI"), ("004020.KS", "현대제철", "KOSPI"),
+    ("051910.KS", "LG화학", "KOSPI"), ("096770.KS", "SK이노베이션", "KOSPI"),
+    ("010950.KS", "S-Oil", "KOSPI"), ("011170.KS", "롯데케미칼", "KOSPI"),
+    ("011780.KS", "금호석유", "KOSPI"), ("015760.KS", "한국전력", "KOSPI"),
+    ("036460.KS", "한국가스공사", "KOSPI"), ("009830.KS", "한화솔루션", "KOSPI"),
+    # KOSPI 소비재 / 유통 / 식품 / 화장품
+    ("033780.KS", "KT&G", "KOSPI"), ("090430.KS", "아모레퍼시픽", "KOSPI"),
+    ("051900.KS", "LG생활건강", "KOSPI"), ("097950.KS", "CJ제일제당", "KOSPI"),
+    ("271560.KS", "오리온", "KOSPI"), ("004370.KS", "농심", "KOSPI"),
+    ("003230.KS", "삼양식품", "KOSPI"), ("000080.KS", "하이트진로", "KOSPI"),
+    ("139480.KS", "이마트", "KOSPI"), ("004170.KS", "신세계", "KOSPI"),
+    ("023530.KS", "롯데쇼핑", "KOSPI"), ("008770.KS", "호텔신라", "KOSPI"),
+    ("282330.KS", "BGF리테일", "KOSPI"), ("021240.KS", "코웨이", "KOSPI"),
+    # KOSDAQ 핵심 우량주 30개
+    ("247540.KQ", "에코프로비엠", "KOSDAQ"), ("086520.KQ", "에코프로", "KOSDAQ"),
+    ("196170.KQ", "알테오젠", "KOSDAQ"), ("028300.KQ", "HLB", "KOSDAQ"),
+    ("141080.KQ", "리가켐바이오", "KOSDAQ"), ("000250.KQ", "삼천당제약", "KOSDAQ"),
+    ("145020.KQ", "휴젤", "KOSDAQ"), ("214150.KQ", "클래시스", "KOSDAQ"),
+    ("058470.KQ", "리노공업", "KOSDAQ"), ("403870.KQ", "HPSP", "KOSDAQ"),
+    ("263750.KQ", "펄어비스", "KOSDAQ"), ("293490.KQ", "카카오게임즈", "KOSDAQ"),
+    ("035900.KQ", "JYP Ent.", "KOSDAQ"), ("041510.KQ", "에스엠", "KOSDAQ"),
+    ("122870.KQ", "와이지엔터테인먼트", "KOSDAQ"), ("253450.KQ", "스튜디오드래곤", "KOSDAQ"),
+    ("066970.KQ", "엘앤에프", "KOSDAQ"), ("278280.KQ", "천보", "KOSDAQ"),
+    ("039030.KQ", "이오테크닉스", "KOSDAQ"), ("240810.KQ", "원익IPS", "KOSDAQ"),
+    ("036930.KQ", "주성엔지니어링", "KOSDAQ"), ("084370.KQ", "유진테크", "KOSDAQ"),
+    ("095340.KQ", "ISC", "KOSDAQ"), ("067310.KQ", "하나마이크론", "KOSDAQ"),
+    ("214450.KQ", "파마리서치", "KOSDAQ"), ("086900.KQ", "메디톡스", "KOSDAQ"),
+    ("237690.KQ", "에스티팜", "KOSDAQ"), ("298380.KQ", "에이비엘바이오", "KOSDAQ"),
+    ("277810.KQ", "레인보우로보틱스", "KOSDAQ"), ("064760.KQ", "티씨케이", "KOSDAQ"),
 ]
 
 US_FALLBACK: List[Tuple[str, str, str]] = [
@@ -377,7 +444,7 @@ def check_password() -> bool:
         pw = st.text_input("비밀번호", type="password", placeholder="비밀번호 입력")
         submitted = st.form_submit_button("잠금 해제", use_container_width=True, type="primary")
         if submitted:
-            if hmac.compare_digest(pw, expected_pw):
+            if hmac.compare_digest(pw.encode("utf-8"), expected_pw.encode("utf-8")):
                 st.session_state["authed"] = True
                 st.rerun()
             else:
@@ -424,11 +491,16 @@ def main() -> None:
         universe: List[Tuple[str, str, str]] = []
 
         with st.status("최신 종목 목록을 불러오는 중...", expanded=False) as status:
+            kr_cnt, us_cnt = 0, 0
             if "한국" in market_choice:
-                universe.extend(client.fetch_kr_universe(200, 100))
+                kr_list = client.fetch_kr_universe(200, 100)
+                kr_cnt = len(kr_list)
+                universe.extend(kr_list)
             if "미국" in market_choice:
-                universe.extend(client.fetch_us_universe())
-            status.update(label=f"총 {len(universe)}개 종목 목록 확보 완료", state="complete")
+                us_list = client.fetch_us_universe()
+                us_cnt = len(us_list)
+                universe.extend(us_list)
+            status.update(label=f"총 {len(universe)}개 종목 확보 완료 (한국 {kr_cnt}개 · 미국 {us_cnt}개)", state="complete")
 
         cfg = FilterConfig(
             max_above_low_pct=float(max_above_low),
